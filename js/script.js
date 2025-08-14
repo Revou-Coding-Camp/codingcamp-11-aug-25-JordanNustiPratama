@@ -23,3 +23,14 @@ document.getElementById('messageForm').addEventListener('submit', function(e) {
     // Reset form
     document.getElementById('messageForm').reset();
 });
+
+console.log("Script loaded successfully!");
+
+welcomeSpeech();
+
+function welcomeSpeech() {
+    let userName = prompt("Masukkan nama Anda:");
+    if (userName) {
+        document.getElementById('user-greeting').textContent = userName;
+    }
+}
