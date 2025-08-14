@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=1366, initial-scale=1.0">
+    <title>Portofolio Jordan</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <div class="navbar">
+        <img src="Image/Logo revoU.png" alt="Logo RevoU">
+        <div class="nav-menu">
+            <a href="#home">Home</a>
+            <a href="#profile">Our Profile</a>
+            <a href="#portofolio">Portofolio</a>
+            <a href="#message">Message Us</a>
+        </div>
+    </div>
+    <hr/>
+
+    <!-- Welcome Section -->
+    <div class="welcome-section" id="home">
+        <h1>Welcome <span id="user-greeting">User</span> to Portofolio Jordan</h1>
+        <p>Ini adalah website latihan pertama</p>
+        <div class="ukuran-box">1366×578</div>
+    </div>
+    <hr/>
+
+    <!-- Headquarter Section -->
+    <div class="section-title" id="profile">Our Headquarter</div>
+    <div class="headquarters-container">
+        <div class="headquarter">
+            <div class="headquarter-circle">
+                <img src="Image/Jakarta.jpg" alt="Jakarta">
+            </div>
+            <div class="headquarter-label">Jakarta</div>
+        </div>
+        <div class="headquarter">
+            <div class="headquarter-circle">
+                <img src="Image/Bandung.jpeg" alt="Bandung">
+            </div>
+            <div class="headquarter-label">Bandung</div>
+        </div>
+        <div class="headquarter">
+            <div class="headquarter-circle">
+                <img src="Image/Surabaya.jpeg" alt="Surabaya">
+            </div>
+            <div class="headquarter-label">Surabaya</div>
+        </div>
+    </div>
+    <hr/>
+
+    <!-- Portofolio Section -->
+    <div class="section-title" id="portofolio">Portofolio</div>
+        <div class="portofolio-image-container">
+    <img src="Image/Portofolio.jpeg" alt="Portofolio A4" class="a4-image">
+        </div>
+        <div style="height: 50px; margin-left: 60px; color: #aaa; font-style: italic;">
+        </div>
+    <hr/>
+
+    <!-- Message Us Section -->
+    <div class="message-section" id="message">
+        <h1>Message Us</h1>
+        <div class="message-flex">
+            <!-- Form Message Us -->
+            <form id="messageForm" class="message-form">
+                <label for="name">Nama:</label><br>
+                <input type="text" id="name" name="name"><br><br>
+
+                <label for="birthdate">Tanggal Lahir:</label><br>
+                <input type="date" id="birthdate" name="birthdate"><br><br>
+
+                <label>Jenis Kelamin:</label><br>
+                <input type="radio" id="laki" name="gender" value="Laki-laki">
+                <label for="laki">Laki-laki</label>
+                <input type="radio" id="perempuan" name="gender" value="Perempuan">
+                <label for="perempuan">Perempuan</label><br><br>
+
+                <label for="pesan">Pesan:</label><br>
+                <textarea id="pesan" name="pesan" rows="4"></textarea><br><br>
+
+                <button type="submit">Submit</button>
+            </form>
+            <!-- Hasil input akan tampil di sini -->
+            <div id="hasilInput" class="hasil-input">
+                <div id="output"></div>
+            </div>
+        </div>
+    </div>
+    <hr/>
+
+    <div class="footer">
+        Created by RevoU
+    </div>
+    <hr/>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
